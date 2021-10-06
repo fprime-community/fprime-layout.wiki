@@ -1,0 +1,21 @@
+== Input
+
+A column vector _D_ with the instances and ports in the first column
+vertically sorted
+
+== Output
+
+_D_ with the remaining columns vertically sorted
+
+== Procedure
+
+Same as for
+https://github.jpl.nasa.gov/bocchino/fprime-to-pic/wiki/Sort-First-Column[Sort First Column],
+except for the following:
+
+* When computing scores, examine the input port vectors, and
+use the ranks of the output ports to which they are connected.
+Since an input port in general can be connected to a set of output ports, we 
+take the min and max over a set of scores.
+
+* When computing ranks, start at zero for each column.

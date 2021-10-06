@@ -1,0 +1,31 @@
+== Input
+
+A topology _T_
+
+== Output
+
+A column vector _D_
+
+== Procedure
+
+. Let _D_ initially consist of one empty column
+. Let the *score* of an instance _I_ with respect to _T_ be
+the number of instances reachable from _I_ by traversing output ports,
+and stopping if a cycle is encountered.
+. Let _L_ be the list of instances appearing in connections in _T_, sorted in 
+order of score with respect to _T_, highest first.
+. Let _V_ be the set of visited instances, initially empty
+. For each instance _I_ in _L_ in the sorted order:
+  .. Let _C_ be the first column in _D_
+  .. Do _place(I, C)_
+
+== Function _place(I: Instance, C: Column)_
+
+. If _I_ is not in _V_:
+  .. Add _I_ to _C_
+  .. Add _I_ to _V_
+  .. Let _L_ be the list of instances _I'_ appearing in connections _I -> I'_ out of _I_ in _T_,
+sorted in order of score with respect to _T_, highest first.
+  .. For each instance _I'_ in _L_ in the sorted order:
+     ... Let _C'_ be the column to the right of _C_ in _D_, creating a new column if necessary
+     ... Do _place(I', C')_

@@ -1,0 +1,13 @@
+A
+out
+0
+B
+in
+0
+
+A
+out
+1
+C
+in
+0

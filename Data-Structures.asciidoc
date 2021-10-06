@@ -1,0 +1,70 @@
+This page describes the data structures used in the implementation.
+
+== Topology
+
+. *Port:* An FPP port, represented as a unique ID (a number).
+
+. *Port Kind:* Input or Output.
+
+. *Syntactic Port:* A triple `(instanceName, portName, portNumber)`,
+also written as `instanceName.portName[portNumber]`.
+For example, `timer.schedIn[0]`.
+
+. *Ports:* A mapping from ports to syntactic ports.
+
+. *Port Map:* A mapping from port numbers to ports.
+
+. *Instance:* An FPP component instance.
+Each instance has the following members:
+
+.. _name_: The name of the instance.
+.. _portMaps_: A mapping from port kind to a mapping from port names to port maps.
+For example, the expression `portMaps(Input)(schedIn)(0)` returns the input port
+corresponding to port number 0 of port name `schedIn`.
+
+. *Connection:* A connection between ports.
+
+. *ConnectionsTo:* A mapping from output ports to input ports. `connectionsTo(p)`
+represents the unique port connected to `p`.
+
+. *ConnectionsFrom:* A mapping from input ports to sets of output ports.
+`connectionsFrom(p)` represents the set of ports connected to `p`.
+
+. *Topology:* A list of connections.
+
+== Layout
+
+. *Column Vector:* A vector (immutable array) of columns to be displayed
+left to right in the drawing of a topology.
+The figure below shows a column vector with three columns.
+
+. *Column:* A vector of column elements to be stacked
+vertically in the drawing of a topology.
+In the figure below, the second column from the left has three elements.
+
+. *Column Element:* Each column element _E_ has the following members:
+
+.. _instance_: An instance _I_ to be displayed at the position in the vertical 
+stack
+corresponding to _E_.
+
+.. _ports_: A mapping from port kind _k_ to a vector containing the port
+vectors of _I_ of kind _k_, in the order of display from top to bottom
+in the drawing.
+
++
+In the figure below, in column two, the second vertical element has
+the following members:
+
+* _name_ is `RateGroup2Comp`.
+* _ports(Input)_ has one element `CycleIn`.
+* `cycleIn` is a port vector of size 1 with contents `[ 0 ]`.
+* _ports(Output)_ has one element `RateGroupMemberOut`.
+* `schedOut` is a port vector of size 2 with contents `[ 0, 1 ]`.
+
+. *Column Port Vector:* A vector containing the connected port numbers
+associated with a port name, in numeric order.
+
+[#example-column-vector]
+.An example of a rendered column vector
+image::diagrams/RateGroups.png[Rate Group Topology]
