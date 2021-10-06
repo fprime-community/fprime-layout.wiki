@@ -9,8 +9,8 @@ is suitable for rendering.
 
 == Procedure
 
-. https://github.jpl.nasa.gov/bocchino/fprime-to-pic/wiki/Place-Instances[Place the instances of _T_ into a column vector _D_].
+. https://github.com/fprime-community/fprime-layout/wiki/Place-Instances[Place the instances of _T_ into a column vector _D_].
 
-. https://github.jpl.nasa.gov/bocchino/fprime-to-pic/wiki/Sort-First-Column[Sort the ports and instances in the first column of _D_].
+. https://github.com/fprime-community/fprime-layout/wiki/Sort-First-Column[Sort the ports and instances in the first column of _D_].
 
-. https://github.jpl.nasa.gov/bocchino/fprime-to-pic/wiki/Sort-Remaining-Columns[Sort the ports and instances in the second and following columns of _D_].
+. https://github.com/fprime-community/fprime-layout/wiki/Sort-Remaining-Columns[Sort the ports and instances in the second and following columns of _D_].

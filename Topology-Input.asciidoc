@@ -39,7 +39,7 @@ in
 
 There are two connections.
 In the 
-https://github.jpl.nasa.gov/bocchino/fpp[FPP modeling language],
+https://fprime-community.github.io/fpp[FPP modeling language],
 you would write these connections as follows:
 
 ----

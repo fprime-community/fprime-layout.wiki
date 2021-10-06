@@ -10,7 +10,7 @@ _D_ with the remaining columns vertically sorted
 == Procedure
 
 Same as for
-https://github.jpl.nasa.gov/bocchino/fprime-to-pic/wiki/Sort-First-Column[Sort First Column],
+https://github.com/fprime-community/fprime-layout/wiki/Sort-First-Column[Sort First Column],
 except for the following:
 
 * When computing scores, examine the input port vectors, and
