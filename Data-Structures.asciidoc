@@ -58,9 +58,9 @@ the following members:
 
 * _name_ is `RateGroup2Comp`.
 * _ports(Input)_ has one element `CycleIn`.
-* `cycleIn` is a port vector of size 1 with contents `[ 0 ]`.
+* `CycleIn` is a port vector of size 1 with contents `[ 0 ]`.
 * _ports(Output)_ has one element `RateGroupMemberOut`.
-* `schedOut` is a port vector of size 2 with contents `[ 0, 1 ]`.
+* `RateGroupMemberOut` is a port vector of size 4 with contents `[ 0, 1, 2, 3 ]`.
 
 . *Column Port Vector:* A vector containing the connected port numbers
 associated with a port name, in numeric order.
